@@ -13,11 +13,11 @@ ReleaseBox is a native macOS application for packaging `.app` bundles into distr
 
 ## Download
 
-ReleaseBox is planned as a **free download**.
+**ReleaseBox 1.0.0** is planned as a **free download**.
 
 There is no published release yet. Once one is available, you'll be able to find the downloadable DMG on the [Releases page](https://github.com/thehyperbread/ReleaseBox/releases).
 
-> **Status:** Preparing for first public release. Features and compatibility may change during testing.
+> **Status:** Preparing ReleaseBox **1.0.0** for its first public release. The installer is not available yet.
 
 ## How it works
 
